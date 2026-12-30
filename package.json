@@ -1,0 +1,25 @@
+{
+  "name": "aws-lambda",
+  "version": "1.0.0",
+  "description": "A small test to see how AWS Lambda handles multiple requests at the same time without having to provision additional servers.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:coverage": "npm test -- --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yihad2020/aws-lambda.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yihad2020/aws-lambda/issues"
+  },
+  "homepage": "https://github.com/yihad2020/aws-lambda#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
